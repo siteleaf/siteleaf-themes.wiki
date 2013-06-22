@@ -1,8 +1,10 @@
 Other Siteleaf themes are available on Github for inspiration:
 
-- [Siteleaf.com marketing site](http://siteleaf.com) - https://github.com/siteleaf/siteleaf.com
-- [Café Jonnie](http://cafejonnie.com) - https://github.com/destroytoday/cafejonnie.com
-- [Sawyer Hollenshead](http://sawyerhollenshead.com) - https://github.com/sawyerh/sawyerh.com
-- [Bar Lawrence](http://barlawrence.com) - https://github.com/oakstudios/barlawrence
+Site | Github
+-----|-------
+[Siteleaf.com marketing site](http://siteleaf.com) | https://github.com/siteleaf/siteleaf.com
+[Café Jonnie](http://cafejonnie.com) | https://github.com/destroytoday/cafejonnie.com
+[Sawyer Hollenshead](http://sawyerhollenshead.com) | https://github.com/sawyerh/sawyerh.com
+[Bar Lawrence](http://barlawrence.com) | https://github.com/oakstudios/barlawrence.com
 
 If you have a theme you'd like to share with the community, feel free to add it.
