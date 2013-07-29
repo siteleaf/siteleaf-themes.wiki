@@ -6,6 +6,7 @@ Site | Theme source
 [Café Jonnie](http://cafejonnie.com) | https://github.com/destroytoday/cafejonnie.com
 [Sawyer Hollenshead](http://sawyerhollenshead.com) | https://github.com/sawyerh/sawyerh.com
 [Bar Lawrence](http://barlawrence.com) | https://github.com/oakstudios/barlawrence.com
+[Newswordy](http://newswordy.com) | https://github.com/oakstudios/newswordy.com
 [Ethan Turkeltaub](http://ethnt.me) | https://github.com/eturk/ethnt.me
 
 If you have a theme you'd like to share with the community, feel free to add it.
