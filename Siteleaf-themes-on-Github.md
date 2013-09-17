@@ -11,5 +11,6 @@ Site | Theme source
 [Ethan Turkeltaub](http://ethnt.me) | https://github.com/eturk/ethnt.me
 [Balzac theme](http://balzac.siteleaf.net) | https://github.com/destroytoday/Balzac-for-Siteleaf
 [Martin theme](http://martin.siteleaf.net) | https://github.com/destroytoday/martin-for-siteleaf
+[Philip Singh](http://phlp.es) | https://github.com/phlpes/phlp.es
 
 If you have a theme you'd like to share with the community, feel free to add it.
