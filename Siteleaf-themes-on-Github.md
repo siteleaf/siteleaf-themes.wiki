@@ -11,6 +11,7 @@ Site | Theme source
 [Ethan Turkeltaub](http://ethnt.me) | https://github.com/eturk/ethnt.me
 [Balzac theme](http://balzac.siteleaf.net) | https://github.com/destroytoday/Balzac-for-Siteleaf
 [Martin theme](http://martin.siteleaf.net) | https://github.com/destroytoday/martin-for-siteleaf
+[Ghostwriter theme](http://ghostwriter.siteleaf.net) | https://github.com/devinhalladay/ghostwriter-for-siteleaf
 [Philip Singh](http://phlp.es) | https://github.com/phlpes/phlp.es
 [Larry Fox](http://larryfox.us) | https://github.com/larrythefox/larryfox.us
 
