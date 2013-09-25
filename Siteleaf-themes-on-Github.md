@@ -14,5 +14,6 @@ Site | Theme source
 [Ghostwriter theme](http://ghostwriter.siteleaf.net) | https://github.com/devinhalladay/ghostwriter-for-siteleaf
 [Philip Singh](http://phlp.es) | https://github.com/phlpes/phlp.es
 [Larry Fox](http://larryfox.us) | https://github.com/larrythefox/larryfox.us
+[Otlet's Shelf theme](http://otletsshelf.siteleaf.net) | https://github.com/destroytoday/otletsshelf-for-siteleaf
 
 If you have a theme you'd like to share with the community, feel free to add it.
