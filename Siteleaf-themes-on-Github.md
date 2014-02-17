@@ -11,12 +11,6 @@ Site | Theme source
 [Ethan Turkeltaub](http://ethnt.me) | https://github.com/eturk/ethnt.me
 [Balzac theme](http://balzac.siteleaf.net) | https://github.com/destroytoday/Balzac-for-Siteleaf
 [Martin theme](http://martin.siteleaf.net) | https://github.com/destroytoday/martin-for-siteleaf
-[Ghostwriter theme](http://ghostwriter.siteleaf.net) | https://github.com/devinhalladay/ghostwriter-for-siteleaf
-[Larry Fox](http://larryfox.us) | https://github.com/larrythefox/larryfox.us
-[Otlet's Shelf theme](http://otletsshelf.siteleaf.net) | https://github.com/destroytoday/otletsshelf-for-siteleaf
-[Jessica Harllee](http://jessicaharllee.com) | https://github.com/harllee/jessicaharllee.com
 [Philip Singh](http://phlp.es) | https://github.com/phlpes/phlp.es
-[Shaken Grid](http://shakengrid.siteleaf.net) | https://github.com/sawyerh/shaken-grid-siteleaf
-[Kilian McMahon](http://kilmc.com) | https://github.com/kilmc/kilmc.com
 
 If you have a theme you'd like to share with the community, feel free to add it.
