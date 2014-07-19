@@ -15,7 +15,6 @@ Site | Theme source
 [Larry Fox](http://larryfox.us) | https://github.com/larrythefox/larryfox.us
 [Otlet's Shelf theme](http://otletsshelf.siteleaf.net) | https://github.com/destroytoday/otletsshelf-for-siteleaf
 [Jessica Harllee](http://jessicaharllee.com) | https://github.com/harllee/jessicaharllee.com
-[Philip Enderwood](http://phlp.es) | https://github.com/phlpes/phlp.es
 [Shaken Grid](http://shakengrid.siteleaf.net) | https://github.com/sawyerh/shaken-grid-siteleaf
 [Kilian McMahon](http://kilmc.com) | https://github.com/kilmc/kilmc.com
 
