@@ -18,4 +18,4 @@ Site | Theme source
 [Shaken Grid](http://shakengrid.siteleaf.net) | https://github.com/sawyerh/shaken-grid-siteleaf
 [Kilian McMahon](http://kilmc.com) | https://github.com/kilmc/kilmc.com
 
-If you have a theme you'd like to share with the community, feel free to add it.
+If you have a theme you'd like to share with the community, feel free to add it!
